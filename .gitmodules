@@ -13,3 +13,6 @@
 [submodule "src/leo_simulator-ros2"]
 	path = src/leo_simulator-ros2
 	url = git@github.com:UoM-RSDP-Team-10/leo_simulator-ros2.git
+[submodule "src/rplidar_ros"]
+	path = src/rplidar_ros
+	url = git@github.com:Slamtec/rplidar_ros.git
