@@ -4,3 +4,6 @@
 [submodule "src/mycobot_280_ros2"]
 	path = src/mycobot_280_ros2
 	url = git@github.com:UoM-RSDP-Team-10/mycobot_280_ros2.git
+[submodule "src/arm_moveit_config"]
+	path = src/arm_moveit_config
+	url = git@github.com:UoM-RSDP-Team-10/arm_moveit_config.git
